@@ -127,6 +127,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tymex.it/glossario-timesheet/"/>
   </url>
   <url>
+    <loc>https://www.tymex.it/blog/stima-tempi-commessa-perche-sbagliamo/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tymex.it/blog/stima-tempi-commessa-perche-sbagliamo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tymex.it/en/blog/estimating-job-time-why-we-get-it-wrong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tymex.it/blog/stima-tempi-commessa-perche-sbagliamo/"/>
+  </url>
+  <url>
     <loc>https://www.tymex.it/blog/rapportino-di-intervento-cosa-deve-contenere/</loc>
     <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.tymex.it/blog/rapportino-di-intervento-cosa-deve-contenere/"/>
@@ -174,6 +181,13 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.tymex.it/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tymex.it/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tymex.it/blog/"/>
+  </url>
+  <url>
+    <loc>https://www.tymex.it/en/blog/estimating-job-time-why-we-get-it-wrong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tymex.it/blog/stima-tempi-commessa-perche-sbagliamo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tymex.it/en/blog/estimating-job-time-why-we-get-it-wrong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tymex.it/blog/stima-tempi-commessa-perche-sbagliamo/"/>
   </url>
   <url>
     <loc>https://www.tymex.it/en/blog/service-report-what-it-should-include/</loc>
